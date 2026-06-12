@@ -1,6 +1,22 @@
 # Azure Functions PowerShell sample snippets repository
 
-This repository contains the PowerShell source code featured in [Azure Functions documentation](https://docs.microsoft.com/azure/azure-functions/).
+This repository contains PowerShell source code snippets used as `:::code` includes in [Azure Functions documentation](https://learn.microsoft.com/azure/azure-functions/). It is **not** intended as a standalone sample or project template.
+
+## Contents
+
+| Folder | Purpose |
+|--------|---------|
+| `azure-functions/` | Azure PowerShell CLI scripts for provisioning function apps |
+| `functions-add-output-binding-storage-queue-cli/` | PowerShell function with HTTP trigger + Storage Queue output binding |
+
+## Canonical scenario repositories
+
+If you're looking for complete, deployable Azure Functions projects in PowerShell, use these `azd`-compatible templates instead:
+
+- [functions-quickstart-powershell-azd](https://github.com/Azure-Samples/functions-quickstart-powershell-azd) — HTTP trigger
+- [functions-quickstart-powershell-azd-timer](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-timer) — Timer trigger
+- [functions-quickstart-powershell-azd-cosmosdb](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-cosmosdb) — Azure Cosmos DB trigger
+- [functions-quickstart-powershell-azd-eventhub](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-eventhub) — Event Hubs trigger
 
 ## Contributing
 
